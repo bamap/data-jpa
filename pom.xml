@@ -5,7 +5,7 @@
 
     <groupId>ir.bamap.blu</groupId>
     <artifactId>data-jpa</artifactId>
-    <version>4.2.2</version>
+    <version>4.2.3</version>
 
     <packaging>jar</packaging>
 
@@ -49,8 +49,8 @@
         <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
 
         <spring-boot.version>4.2.1</spring-boot.version>
-        <model.version>5.1.0</model.version>
-        <exception.version>1.1.1</exception.version>
+        <model.version>5.2.0</model.version>
+        <exception.version>1.2.0</exception.version>
 
         <!-- plugins -->
         <maven-source-plugin.version>3.4.0</maven-source-plugin.version>
